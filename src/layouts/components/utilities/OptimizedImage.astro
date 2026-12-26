@@ -6,8 +6,8 @@ interface InlineSvgProps {
   src: string;
   inlineSvg: true;
   alt?: string; // Optional if inlineSvg is true
-  width?: string;
-  height?: string;
+  width?: `${number}`;
+  height?: `${number}`;
   class?: string;
   style?: any;
   [key: string]: any;
@@ -90,25 +90,15 @@ if (inlineSvg && normalizedSrc.includes(".svg")) {
     (inlineSvg && SVG && normalizedSrc.includes(".svg") ? (
       <Fragment set:html={SVG} />
     ) : (
-      // @ts-expect-error
+      // @ts-expect-error Astro's types want a width that is always set
       <Image
         style={style}
         alt={alt || ""}
         width={width}
         height={height}
-        formats={formats}
         loading={loading}
         decoding={decoding}
-        src={(() => {
-          try {
-            return images[normalizedSrc]() as Promise<{
-              default: ImageMetadata;
-            }>;
-          } catch (err) {
-            console.error(`Failed to load image module: ${normalizedSrc}`, err);
-            return undefined;
-          }
-        })()}
+        src={images[normalizedSrc]() as Promise<{ default: ImageMetadata }>}
         {...{ class: Astro.props.class }}
         {...rest}
       />

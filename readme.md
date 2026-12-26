@@ -8,7 +8,7 @@
 
 > 🧩 **Prefer a visual editor?** Folex Lite is also available as a [Tina CMS edition](https://github.com/getastrothemes/folex-lite-astro/blob/tina-cms/readme.md) and a [Sanity CMS edition](https://github.com/getastrothemes/folex-lite-astro/blob/sanity-cms/readme.md). See [Theme Editions](#-theme-editions).
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/getastrothemes/folex-lite-astro) [![Open with CodeSandbox](https://assets.codesandbox.io/github/button-edit-lime.svg)](https://codesandbox.io/p/sandbox/github/getastrothemes/folex-lite-astro) [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/getastrothemes/folex-lite-astro?devcontainer_path=.devcontainer/devcontainer.json)
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/getastrothemes/folex-lite-astro) [![Open with CodeSandbox](https://assets.codesandbox.io/github/button-edit-lime.svg)](https://codesandbox.io/p/sandbox/github/getastrothemes/folex-lite-astro) [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/getastrothemes/folex-lite-astro)
 
 ![Folex Lite Banner](/public/images/og-image.jpg)
 

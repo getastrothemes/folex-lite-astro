@@ -1,7 +1,7 @@
 {
   "name": "folex-lite-astro",
   "type": "module",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "description": "A highly customizable creative agency & personal portfolio business theme built with Tailwind CSS and Astro Js",
   "author": "getastrothemes",
   "license": "MIT",
@@ -16,7 +16,7 @@
     "url": "https://github.com/getastrothemes/folex-lite-astro.git"
   },
   "scripts": {
-    "dev": "npm run toml:watch --watch & astro dev",
+    "dev": "npm run toml:watch -- --watch & astro dev",
     "build": "npm run toml:watch && astro build && npm run remove-draft-from-sitemap",
     "preview": "astro build && npm run remove-draft-from-sitemap && astro preview",
     "astro-check": "astro check",

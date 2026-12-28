@@ -164,6 +164,8 @@ Full usage, customization, and deployment guide:
 
 [Theme Documentation](https://docs.getastrothemes.com/folex/) · [Astro Documentation](https://docs.astro.build) · [Astro Discord server](https://astro.build/chat)
 
+Moving a site you already have? Our guides cover [WordPress](https://getastrothemes.com/blog/wordpress-to-astro-migration/), [Webflow](https://getastrothemes.com/blog/migrate-webflow-to-astro/), [Squarespace](https://getastrothemes.com/blog/migrate-squarespace-to-astro/), [Wix](https://getastrothemes.com/blog/migrate-wix-to-astro/) and [plain HTML](https://getastrothemes.com/blog/html-template-to-astro/).
+
 ## 📄 License
 
 Folex Lite is free and open source under the [MIT License](LICENSE.md).

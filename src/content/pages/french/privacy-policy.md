@@ -1,6 +1,6 @@
 ---
 title: "Politique de confidentialit "
-description: "Ceci est un exemple de description m ta"
+description: "Ceci est un example de description m ta"
 draft: false
 ---
 
